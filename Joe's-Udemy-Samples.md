@@ -1,6 +1,6 @@
 # Table of contents
 1. [Title Sample](#Title-Sample)
-2. [Sub-title sample](##Sub-title-sample)
+2. [Sub-title sample](#Sub-title-sample)
 
 # Title Sample
 ## Sub-title sample
