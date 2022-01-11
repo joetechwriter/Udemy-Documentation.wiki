@@ -1,3 +1,7 @@
+# Table of contents
+1. [Title Sample](#Title-Sample)
+2. [Sub-title sample](##Sub-title-sample)
+
 # Title Sample
 ## Sub-title sample
 Here is my first sample writing assignment
@@ -9,3 +13,4 @@ Here is my first sample writing assignment
 ![joe in the snow](https://github.com/joetechwriter/Udemy-Documentation/blob/main/Joe%20in%20the%20snow.jpg)
 
 [jballard1@gmail.com](mailto:jballard1@gmail.com)
+
